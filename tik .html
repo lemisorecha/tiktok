@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TikTok Interface</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+/* BODY */
+body {
+  background: black ;
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* HEADER */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  background: green;
+  z-index: 10;
+}
+
+/* VIDEO FEED */
+.feed {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-box {
+  width: 70%;
+  height: 90%;
+  background: gray;
+  position: relative;
+}
+
+/* VIDEO INFO */
+.video-info {
+  position: absolute;
+  bottom: 80px;
+  left: 15px;
+}
+
+.video-info h4 {
+  margin-bottom: 8px;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  position: absolute;
+  right: 10px;
+  bottom: 100px;
+  text-align: center;
+}
+
+.actions div {
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.actions span {
+  font-size: 24px;
+  display: block;
+}
+
+/* BOTTOM NAV */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: black;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  border-top: 1px solid #333;
+}
+
+.bottom-nav div {
+  text-align: center;
+  font-size: 12px;
+}
+
+.plus {
+  background: white;
+  color: black;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+
+
+<!-- HEADER -->
+<div class="header">
+  Following  Friends For You
+</div>
+
+<!-- VIDEO FEED -->
+<div class="feed">
+  <div class="video-box">
+
+    <!-- VIDEO INFO -->
+    <div class="video-info">
+      <h4>@username</h4>
+      <p>lammiitu lammiif@searchingsight..see more</p>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="actions">
+      <div><span><h1>🧑‍🎨</h1></span>45</div>
+      <div><span><h1>❤️</h1></span>120</div>
+      <div><span><h1>💬</h1></span>45</div>
+      <div><span><h1>↗️</h1></span>Share</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+<div class="bottom-nav">
+  <div><h1>🏠</h1>Home</div>
+  <div><h1>📰</h1>Explore</div>
+  <div class="plus"><h1></h1>+</div>
+  <div><h1>🟩</h1>Inbox</div>
+  <div><h1>🤵‍♂️</h1>Profile</div>
+
+</body>
+</html>
